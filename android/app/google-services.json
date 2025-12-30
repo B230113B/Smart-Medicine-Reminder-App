@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "520562334497",
+    "project_id": "smart-medicine-reminder-2ae74",
+    "storage_bucket": "smart-medicine-reminder-2ae74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520562334497:android:2c400e4a5667480d22fc60",
+        "android_client_info": {
+          "package_name": "com.example.smart_medicine_reminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVSCBC1wVJy5hecTJWLmiVFs_XZK6l6Yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
